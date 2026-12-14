@@ -4,7 +4,7 @@ Et felles juletre og en piksel-mosaikk på tavla. Hver elev lager én pyntegjens
 
 ## Slik gjør du det
 
-### 1. Finn nummeret ditt
+### 1. Finn nummeret ditt på Teams
 
 Dine filer er:
 
@@ -17,11 +17,6 @@ Du endrer bare dine to filer. Ingen andre filer.
 
 ### 2. Hent repoet og lag din egen branch
 
-```bash
-git clone https://github.com/LÆRERENS-BRUKER/arets-juletre.git
-cd arets-juletre
-git switch -c pynt-07
-```
 
 En **branch** er din egen kopi av prosjektet.
 
