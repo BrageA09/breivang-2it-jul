@@ -1,0 +1,153 @@
+/* Lærerens fil. Elevene endrer ikke denne. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  color: #fdf6e3;
+  background: radial-gradient(ellipse at top, #16324f 0%, #0b1622 70%);
+}
+
+.topp {
+  text-align: center;
+  padding: 1rem 1rem 0;
+}
+
+.topp h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  color: #e9c46a;
+}
+
+#teller { margin: 0.3rem 0 0; font-size: 1.2rem; }
+
+.scene {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 1rem 2rem 2rem;
+}
+
+/* ---------- Juletreet ---------- */
+
+.tre-omrade {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stjerne {
+  width: 70px;
+  height: 70px;
+  background: #ffd60a;
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  margin-bottom: -20px;
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 0 12px #ffd60a);
+}
+
+.tre-boks {
+  position: relative;
+  width: min(620px, 90vw);
+  height: min(680px, 75vh);
+}
+
+.tre {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#2d6a4f, #1b4332);
+  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+}
+
+.stamme {
+  width: 80px;
+  height: 50px;
+  background: #6f4518;
+}
+
+.pynt-lag {
+  position: absolute;
+  inset: 0;
+}
+
+/* Grunnstil for en plass på treet. Elevens .pynt-NN overstyrer dette. */
+.pynt {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  margin: -28px 0 0 -28px; /* sentrerer plassen, så elevene kan bruke transform fritt */
+}
+
+/* Plass som ikke er tatt ennå */
+.pynt.ledig {
+  border: 2px dashed rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  background: none;
+}
+
+.lapp {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: Arial, sans-serif;
+  font-size: 0.7rem;
+  white-space: nowrap;
+  color: #fdf6e3;
+  text-shadow: 0 0 3px #000;
+  pointer-events: none;
+}
+
+/* ---------- Mosaikken ---------- */
+
+.mosaikk-omrade { text-align: center; }
+
+.mosaikk-omrade h2 {
+  margin: 0 0 0.75rem;
+  color: #e9c46a;
+}
+
+.mosaikk {
+  display: grid;
+  grid-template-columns: repeat(6, auto);
+  gap: 0.6rem;
+}
+
+.flis {
+  width: 118px;
+}
+
+.piksler {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  width: 110px;
+  height: 110px;
+  margin: 0 auto;
+  background: #0b1622;
+  border: 2px solid #e9c46a;
+}
+
+.flis.ledig .piksler {
+  border: 2px dashed rgba(255, 255, 255, 0.35);
+  background: none;
+}
+
+.flis-navn {
+  margin: 0.2rem 0 0;
+  font-family: Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.flis-hilsen {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 0.7rem;
+  opacity: 0.85;
+  min-height: 1.6em;
+}

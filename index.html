@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Årets julebilde fra IT-linja</title>
+  <link rel="stylesheet" href="tavle.css">
+</head>
+<body>
+
+  <header class="topp">
+    <h1>Årets julebilde fra IT-linja 2026</h1>
+    <p id="teller" aria-live="polite">Laster pynt ...</p>
+  </header>
+
+  <main class="scene">
+
+    <section class="tre-omrade" aria-label="Juletreet med elevenes pynt">
+      <div class="stjerne" aria-hidden="true"></div>
+      <div class="tre-boks">
+        <div class="tre" aria-hidden="true"></div>
+        <div class="pynt-lag" id="pyntLag"></div>
+      </div>
+      <div class="stamme" aria-hidden="true"></div>
+    </section>
+
+    <section class="mosaikk-omrade" aria-label="Piksel-mosaikk">
+      <h2>Piksel-mosaikken</h2>
+      <div class="mosaikk" id="mosaikk"></div>
+    </section>
+
+  </main>
+
+  <script src="tavle.js"></script>
+</body>
+</html>
