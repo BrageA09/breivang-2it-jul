@@ -5,18 +5,18 @@
 
 leggTil({
   nr: 6,
-  navn: "",    // Fornavn eller kallenavn. Ikke etternavn (personvern).
-  hilsen: "",  // Kort julehilsen, maks 40 tegn
+  navn: "jonah :)",
+  hilsen: "heidu, godjul, eller noe sånt.",
   piksler: [
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    ".........."
+    "rrrrgyllll",
+    "rrrrgyllll",
+    "rrrllrrlll",
+    "rrlrgylrll",
+    "rrlrgylrll",
+    "rrlrgylrll",
+    "rrlrgylrll",
+    "rrrllrrlll",
+    "rrrrgyllll",
+    "rrrrgyllll"
   ]
 });
