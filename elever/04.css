@@ -3,5 +3,18 @@
    Plassen er 56 x 56 piksler. */
 
 .pynt-04 {
+   background-color: #d62828; 
+   border-radius: 50%;
+   animation: glow-04 1.5s ease-in-out infinite alternate;
+}
 
+@keyframes glow-04 {
+  from {
+    box-shadow: 0 0 10px #9cff6b;
+    background-color: green;
+  }
+  to {
+    box-shadow: 0 0 20px #ff6b6b;
+    background-color: #d62828
+  }
 }
