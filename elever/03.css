@@ -2,5 +2,19 @@
    Regel: bruk bare .pynt-03 i denne filen (også ::before og ::after).
    Plassen er 56 x 56 piksler. */
 
-.pynt-03 {
+.pynt-03{
+    background: radial-gradient(circle at 30% 25%, white, deepskyblue, darkblue);
+    border-radius: 50%;
+    box-shadow: 0 0 20px deepskyblue;
+}
+
+.pynt-03::before {
+    content: "";
+    position: absolute;
+    background-color: gold;
+    width: 16px;
+    height: 8px;
+    top: -6px;
+    left: 20px;
+    border-radius: 3px;
 }
