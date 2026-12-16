@@ -3,4 +3,18 @@
    Plassen er 56 x 56 piksler. */
 
 .pynt-13 {
+   background-color: red;
+   border-radius: 50%;
+
+   border: 5px dotted green;
+   outline: 15px dotted yellow;
+   outline-offset: -35px;
+   background:radial-gradient(red, yellow, red, yellow);
+   
+   animation: blink-13 2s infinite alternate;
+}
+
+@keyframes blink-13 {
+  from { box-shadow: 0 0 4px yellow; }
+  to   { box-shadow: 0 0 25px yellow; }
 }
